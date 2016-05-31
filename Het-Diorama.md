@@ -1,0 +1,1 @@
+Hier komt meer uitleg over het eindresultaat en voorbeelden van wat kinderen al gemaakt hebben. 
