@@ -1,1 +1,1 @@
-Welcome to the HetDioramaProject wiki!
+Welkom bij de wiki van Het Diorama Project!
