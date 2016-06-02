@@ -8,4 +8,5 @@
 <a href="https://github.com/TheDioramaProject/HetDioramaProject/wiki/Voor-Makers"><img src="https://github.com/TheDioramaProject/HetDioramaProject/wiki/images/maker-01.png" width="25%"/></a>
 </p>
 
-Welkom bij de wiki van Het Diorama Project!
+---
+Welkom op de Github Wiki van het Diorama Project. Hier vindt je alle informatie over het project met tientallen tips, weetjes, handleidingen en coole ideeën. 
