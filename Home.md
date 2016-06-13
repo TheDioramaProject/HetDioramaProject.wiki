@@ -10,3 +10,5 @@
 
 ---
 Welkom op de Github Wiki van het Diorama Project. Hier vindt je alle informatie over het project met tientallen tips, weetjes, handleidingen en coole ideeën. 
+
+_We zijn nog volop aan het werken aan de wiki! Kom over enkele weken nog eens terug voor meer informatie._
