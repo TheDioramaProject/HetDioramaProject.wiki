@@ -1,5 +1,3 @@
-# Voor Leerkrachten
-
 Ondanks al het onderzoek, kan niemand exact voorspellen hoe de wereld er over enkele decennia zal uitzien. Nochtans wordt er van ons verwacht dat we kinderen onderwijzen om actieve en innovatieve mensen te worden in deze onvoorspelbare wereld. Daarnaast verandert technologie aan een snel tempo.  We hebben onze klaslokalen al uitgerust met allerlei technologische snufjes, maar de manier van lesgeven is amper veranderd. 
 
 ### Maar wat kunnen we daaraan doen?
