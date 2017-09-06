@@ -10,7 +10,8 @@ Het Diorama Project is een reeks van activiteiten waarbij elektronica op een ver
 
 Dit multidisciplinair project brengt jouw leerlingen op een creatieve en tastbare manier in contact met onze digitale maatschappij.
 
-In [dit filmpje](https://youtu.be/L_S_ZPBilU8) wordt alles nog eens op een rijtje gezet!
+
+In <a href="https://youtu.be/L_S_ZPBilU8" target="_blank">dit filmpje</a> wordt alles nog eens op een rijtje gezet!
 
 Eerder dit jaar werd het Diorama Project in Finland genomineerd voor de 'International LUMA StarT Education Award 2017'.
 
@@ -18,7 +19,7 @@ Eerder dit jaar werd het Diorama Project in Finland genomineerd voor de 'Interna
 Het Diorama Project focust op kinderen in het 4de, 5de en 6de leerjaar van het basisonderwijs. 
 
 Wil je het project ook in jouw klas organiseren? Dat kan! We leggen je stap voor stap uit hoe het in zijn werk gaat!
-* Lees [hier](https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Projectplan.pdf) meer over de inhoud van het project. 
-* Lees [hier](https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Richtlijnen.pdf) enkele richtlijnen waarmee je best rekening houdt. 
+* Lees <a href="https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Projectplan.pdf" target="_blank">hier</a> meer over de inhoud van het project. 
+* Lees <a href="https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Richtlijnen.pdf" target="_blank">hier</a> enkele richtlijnen waarmee je best rekening houdt. 
 
 [_terug naar hoofdpagina_](https://github.com/TheDioramaProject/HetDioramaProject/wiki)
