@@ -19,5 +19,6 @@ Het Diorama Project focust op kinderen in het 4de, 5de en 6de leerjaar van het b
 Wil je het project ook in jouw klas organiseren? Dat kan! We leggen je stap voor stap uit hoe het in zijn werk gaat!
 * Lees <a href="https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Projectplan.pdf" target="_blank">hier</a> meer over de inhoud van het project. 
 * Lees <a href="https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Richtlijnen.pdf" target="_blank">hier</a> enkele richtlijnen waarmee je best rekening houdt. 
+* Bekijk [hier](https://github.com/TheDioramaProject/HetDioramaProject/wiki/Voor-Makers) alvast de handleidingen die je leerlingen tijdens het project zullen gebruiken.
 
 [_terug naar hoofdpagina_](https://github.com/TheDioramaProject/HetDioramaProject/wiki)
