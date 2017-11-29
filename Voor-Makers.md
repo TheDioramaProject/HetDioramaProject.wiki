@@ -12,6 +12,6 @@ Handleiding 'Programmeren Deel 2': [Klik hier!](https://github.com/TheDioramaPro
 
 Handleiding 'Video's bewerken': [Klik hier!](https://youtu.be/PrjPV3xAU2U)
 
-Wil je je leerlingen een dagboek laten bijhouden tijdens het project, dan vind je hier een template: [Diorama Project Dagboek](https://github.com/TheDioramaProject/HetDioramaProject/blob/master/Project%20dagboek.pdf)
+Wil je je leerlingen een dagboek laten bijhouden tijdens het project, dan vind je hier een template: [Diorama Project Dagboek](https://github.com/TheDioramaProject/HetDioramaProject/blob/master/project_dagboek%20cc.pdf)
 
 [_terug naar hoofdpagina_](https://github.com/TheDioramaProject/HetDioramaProject/wiki)
